@@ -38,3 +38,7 @@ git clone https://github.com/IceCool30/joint-agent-audit-phase-gate.git "$HOME\.
 ```
 
 Project-level install: place the folder at `.opencode/skills/joint-agent-audit-phase-gate/` inside the repository.
+
+## License
+
+MIT — see [LICENSE](LICENSE).
